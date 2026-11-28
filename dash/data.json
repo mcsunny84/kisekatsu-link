@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T23:24:33.946Z",
+ "updated": "2026-11-28T22:07:30.253Z",
  "views": [
   {
    "date": "2026-11-01",
@@ -122,6 +122,12 @@
    "n": 51
   },
   {
+   "date": "2026-11-28",
+   "ch": "meta",
+   "c": "261119-suneung-event",
+   "n": 46
+  },
+  {
    "date": "2026-11-01",
    "ch": "meta",
    "c": "251027-palace-free-en",
@@ -188,6 +194,12 @@
    "n": 10
   },
   {
+   "date": "2026-11-29",
+   "ch": "meta",
+   "c": "261119-suneung-event",
+   "n": 10
+  },
+  {
    "date": "2026-10-27",
    "ch": "meta",
    "c": "251027-palace-free",
@@ -204,12 +216,6 @@
    "ch": "meta",
    "c": "261119-suneung-event",
    "n": 8
-  },
-  {
-   "date": "2026-11-28",
-   "ch": "meta",
-   "c": "261119-suneung-event",
-   "n": 6
   },
   {
    "date": "2026-10-27",
@@ -1026,6 +1032,13 @@
    "ch": "meta",
    "c": "261119-suneung-event",
    "store": "sinsa",
+   "n": 1
+  },
+  {
+   "date": "2026-11-29",
+   "ch": "meta",
+   "c": "261119-suneung-event",
+   "store": "sinnonhyeon",
    "n": 1
   }
  ]
