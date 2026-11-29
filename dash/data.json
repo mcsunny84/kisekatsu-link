@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:07:30.253Z",
+ "updated": "2026-11-29T22:08:37.744Z",
  "views": [
   {
    "date": "2026-11-01",
@@ -182,6 +182,12 @@
    "n": 14
   },
   {
+   "date": "2026-11-29",
+   "ch": "meta",
+   "c": "261119-suneung-event",
+   "n": 12
+  },
+  {
    "date": "2026-10-16",
    "ch": "ig",
    "c": "",
@@ -191,12 +197,6 @@
    "date": "2026-11-07",
    "ch": "th",
    "c": "251107-palace-parking",
-   "n": 10
-  },
-  {
-   "date": "2026-11-29",
-   "ch": "meta",
-   "c": "261119-suneung-event",
    "n": 10
   },
   {
@@ -576,6 +576,12 @@
    "ch": "ig",
    "c": "",
    "n": 1
+  },
+  {
+   "date": "2026-11-29",
+   "ch": "ig",
+   "c": "",
+   "n": 1
   }
  ],
  "clicks": [
@@ -703,6 +709,13 @@
    "ch": "ig",
    "c": "",
    "store": "sinsa",
+   "n": 2
+  },
+  {
+   "date": "2026-11-29",
+   "ch": "meta",
+   "c": "261119-suneung-event",
+   "store": "sinnonhyeon",
    "n": 2
   },
   {
@@ -1032,13 +1045,6 @@
    "ch": "meta",
    "c": "261119-suneung-event",
    "store": "sinsa",
-   "n": 1
-  },
-  {
-   "date": "2026-11-29",
-   "ch": "meta",
-   "c": "261119-suneung-event",
-   "store": "sinnonhyeon",
    "n": 1
   }
  ]
